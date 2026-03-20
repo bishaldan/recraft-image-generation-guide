@@ -1,0 +1,59 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="420" rx="28" fill="#0F172A"/>
+  <text x="56" y="72" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">
+    Request Flow
+  </text>
+  <rect x="54" y="132" width="220" height="168" rx="24" fill="#10233F" stroke="#0B7285" stroke-width="2"/>
+  <text x="112" y="192" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Step 1
+  </text>
+  <text x="88" y="228" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Collect prompt,
+  </text>
+  <text x="98" y="256" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    model, size,
+  </text>
+  <text x="98" y="284" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    files or masks
+  </text>
+
+  <rect x="360" y="132" width="220" height="168" rx="24" fill="#10233F" stroke="#2563EB" stroke-width="2"/>
+  <text x="418" y="192" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Step 2
+  </text>
+  <text x="388" y="228" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Build JSON or
+  </text>
+  <text x="402" y="256" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    multipart body
+  </text>
+
+  <rect x="666" y="132" width="220" height="168" rx="24" fill="#10233F" stroke="#F97316" stroke-width="2"/>
+  <text x="724" y="192" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Step 3
+  </text>
+  <text x="704" y="228" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Call Recraft
+  </text>
+  <text x="706" y="256" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    with bearer auth
+  </text>
+
+  <rect x="972" y="132" width="248" height="168" rx="24" fill="#10233F" stroke="#22C55E" stroke-width="2"/>
+  <text x="1040" y="192" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Step 4
+  </text>
+  <text x="1014" y="228" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Store metadata,
+  </text>
+  <text x="1010" y="256" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    return asset URL,
+  </text>
+  <text x="1034" y="284" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    or save output
+  </text>
+
+  <path d="M274 216H360" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M580 216H666" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M886 216H972" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+</svg>

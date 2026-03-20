@@ -1,0 +1,81 @@
+<svg width="1280" height="900" viewBox="0 0 1280 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="900" rx="32" fill="#F8FAFC"/>
+  <rect x="60" y="60" width="1160" height="780" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="90" y="116" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">
+    Recraft Integration Architecture
+  </text>
+  <text x="90" y="152" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Recommended production flow for image generation, editing, and asset delivery
+  </text>
+
+  <rect x="102" y="230" width="238" height="120" rx="24" fill="#ECFEFF" stroke="#0B7285" stroke-width="2"/>
+  <text x="154" y="282" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Client Apps
+  </text>
+  <text x="132" y="320" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    Web, mobile, admin tools
+  </text>
+
+  <rect x="428" y="210" width="424" height="160" rx="28" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="564" y="264" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
+    Your Backend
+  </text>
+  <text x="468" y="304" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="21">
+    Auth, validation, retries, cost tracking,
+  </text>
+  <text x="468" y="334" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="21">
+    audit logs, prompt policy, storage strategy
+  </text>
+
+  <rect x="938" y="210" width="196" height="160" rx="28" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <text x="976" y="266" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
+    Recraft
+  </text>
+  <text x="991" y="304" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="21">
+    REST API
+  </text>
+
+  <rect x="140" y="500" width="250" height="122" rx="24" fill="#F0FDF4" stroke="#22C55E" stroke-width="2"/>
+  <text x="190" y="554" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    User Inputs
+  </text>
+  <text x="168" y="590" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    Prompt, mask, source image,
+  </text>
+  <text x="190" y="618" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    size, model, controls
+  </text>
+
+  <rect x="488" y="500" width="304" height="122" rx="24" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="532" y="554" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Response Handling
+  </text>
+  <text x="522" y="590" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    Signed URLs, b64 payloads,
+  </text>
+  <text x="546" y="618" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    metadata, error handling
+  </text>
+
+  <rect x="890" y="500" width="240" height="122" rx="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="935" y="554" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Storage Layer
+  </text>
+  <text x="922" y="590" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    Optional proxying,
+  </text>
+  <text x="926" y="618" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    caching, persistence
+  </text>
+
+  <rect x="314" y="708" width="652" height="86" rx="22" fill="#0F172A"/>
+  <text x="348" y="760" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    Recommendation: keep Recraft tokens server-side and do not call the API directly from browsers.
+  </text>
+
+  <path d="M340 290H428" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <path d="M852 290H938" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <path d="M266 350V500" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <path d="M640 370V500" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1036 370V500" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+</svg>
